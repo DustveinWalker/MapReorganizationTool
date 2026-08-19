@@ -1,0 +1,237 @@
+{
+  "mapName": "West China",
+  "sourceMap": "西部.zip",
+  "lapNumber": 1,
+  "sourceLapIndex": 0,
+  "obstacleCount": 5,
+  "obstacles": [
+    {
+      "name": "model.glb",
+      "type": "static",
+      "ID": 1007,
+      "position": {
+        "x": 1.3373379707336426,
+        "y": -0.000999998301267624,
+        "z": 3.8415584564208984
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 302.60546875,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 0.067985899746418,
+        "y": 0.0679859071969986,
+        "z": 0.067985899746418
+      },
+      "isActive": true,
+      "startTime": 1784384914.6670108,
+      "moveType": "PingPong",
+      "movePoints": [
+        {
+          "x": 1.3372819423675537,
+          "y": -0.000999998301267624,
+          "z": 3.8414764404296875
+        },
+        {
+          "x": 0.5868018269538879,
+          "y": -0.000999998301267624,
+          "z": 4.33158016204834
+        }
+      ],
+      "speed": 0.20000000298023224,
+      "respawnTime": 5.0,
+      "appearLaps": [
+        1,
+        2
+      ],
+      "groupId": 0,
+      "orderIndex": 0,
+      "triggerAppearIDs": [],
+      "triggerDisappearIDs": [],
+      "sourceAppearLaps": [
+        0,
+        1
+      ],
+      "lapNumber": 1
+    },
+    {
+      "name": "model1.glb",
+      "type": "static",
+      "ID": 1009,
+      "position": {
+        "x": 2.7348577976226807,
+        "y": -0.000999998301267624,
+        "z": 3.020503282546997
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 92.74644470214844,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 0.0679859071969986,
+        "y": 0.0679859071969986,
+        "z": 0.0679859071969986
+      },
+      "isActive": true,
+      "startTime": 1784384914.6670108,
+      "moveType": "PingPong",
+      "movePoints": [
+        {
+          "x": 2.734858751296997,
+          "y": -0.0010000000474974513,
+          "z": 3.0205631256103516
+        },
+        {
+          "x": 3.703474283218384,
+          "y": -0.0010000000474974513,
+          "z": 2.972550392150879
+        }
+      ],
+      "speed": 0.20000000298023224,
+      "respawnTime": 5.0,
+      "appearLaps": [
+        1,
+        2
+      ],
+      "groupId": 0,
+      "orderIndex": 0,
+      "triggerAppearIDs": [],
+      "triggerDisappearIDs": [],
+      "sourceAppearLaps": [
+        0,
+        1
+      ],
+      "lapNumber": 1
+    },
+    {
+      "name": "model.glb",
+      "type": "static",
+      "ID": 1010,
+      "position": {
+        "x": 1.5645211935043335,
+        "y": -0.000999998301267624,
+        "z": 1.0075857639312744
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 208.2844696044922,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 0.0679859071969986,
+        "y": 0.0679859071969986,
+        "z": 0.0679859071969986
+      },
+      "isActive": true,
+      "startTime": 1784384914.6670108,
+      "moveType": "PingPong",
+      "movePoints": [
+        {
+          "x": 1.5646939277648926,
+          "y": -0.0010000000474974513,
+          "z": 1.0074869394302368
+        },
+        {
+          "x": 1.1301301717758179,
+          "y": -0.0010000000474974513,
+          "z": 0.19998100399971008
+        }
+      ],
+      "speed": 0.20000000298023224,
+      "respawnTime": 5.0,
+      "appearLaps": [
+        1,
+        2
+      ],
+      "groupId": 0,
+      "orderIndex": 0,
+      "triggerAppearIDs": [],
+      "triggerDisappearIDs": [],
+      "sourceAppearLaps": [
+        0,
+        1
+      ],
+      "lapNumber": 1
+    },
+    {
+      "name": "car.glb",
+      "type": "static",
+      "ID": 2169,
+      "position": {
+        "x": 0.8349999785423279,
+        "y": 0.0,
+        "z": 2.302999973297119
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 7.51693058013916,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 0.0570131279528141,
+        "y": 0.0570131279528141,
+        "z": 0.0570131279528141
+      },
+      "isActive": true,
+      "startTime": 1784384914.6670108,
+      "moveType": "None",
+      "movePoints": [],
+      "speed": 5.0,
+      "respawnTime": 5.0,
+      "appearLaps": [
+        1,
+        2
+      ],
+      "groupId": 0,
+      "orderIndex": 0,
+      "triggerAppearIDs": [],
+      "triggerDisappearIDs": [],
+      "sourceAppearLaps": [
+        0,
+        1
+      ],
+      "lapNumber": 1
+    },
+    {
+      "name": "car.glb",
+      "type": "static",
+      "ID": 7374,
+      "position": {
+        "x": 2.962594985961914,
+        "y": 0.0,
+        "z": 1.05788254737854
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 192.65020751953125,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 0.0570131279528141,
+        "y": 0.0570131279528141,
+        "z": 0.0570131279528141
+      },
+      "isActive": true,
+      "startTime": 1784384914.6670108,
+      "moveType": "None",
+      "movePoints": [],
+      "speed": 5.0,
+      "respawnTime": 5.0,
+      "appearLaps": [
+        1,
+        2
+      ],
+      "groupId": 0,
+      "orderIndex": 0,
+      "triggerAppearIDs": [],
+      "triggerDisappearIDs": [],
+      "sourceAppearLaps": [
+        0,
+        1
+      ],
+      "lapNumber": 1
+    }
+  ]
+}

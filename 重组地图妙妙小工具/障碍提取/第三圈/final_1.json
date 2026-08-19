@@ -1,0 +1,94 @@
+{
+  "mapName": "Final 1",
+  "sourceMap": "总决赛1.zip",
+  "lapNumber": 4,
+  "sourceLapIndex": 3,
+  "obstacleCount": 2,
+  "obstacles": [
+    {
+      "name": "model.glb",
+      "type": "static",
+      "ID": 1059,
+      "position": {
+        "x": 2.3218400478363037,
+        "y": -0.000999998301267624,
+        "z": 3.8415660858154297
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 29.729902267456055,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 0.067985899746418,
+        "y": 0.0679859071969986,
+        "z": 0.067985899746418
+      },
+      "isActive": true,
+      "startTime": 1786078438.2265687,
+      "moveType": "PingPong",
+      "movePoints": [
+        {
+          "x": 2.3220245838165283,
+          "y": -0.000999998301267624,
+          "z": 3.8414764404296875
+        },
+        {
+          "x": 2.994875907897949,
+          "y": -0.000999998301267624,
+          "z": 4.997365951538086
+        }
+      ],
+      "speed": 0.20000000298023224,
+      "respawnTime": 5.0,
+      "appearLaps": [
+        4
+      ],
+      "groupId": 0,
+      "orderIndex": 0,
+      "triggerAppearIDs": [],
+      "triggerDisappearIDs": [],
+      "sourceAppearLaps": [
+        3
+      ],
+      "lapNumber": 4
+    },
+    {
+      "name": "car.glb",
+      "type": "static",
+      "ID": 1060,
+      "position": {
+        "x": 0.9549999833106995,
+        "y": 0.0,
+        "z": 3.802000045776367
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 10.926765441894531,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 0.0570131279528141,
+        "y": 0.0570131279528141,
+        "z": 0.0570131279528141
+      },
+      "isActive": true,
+      "startTime": 1786078438.2265687,
+      "moveType": "None",
+      "movePoints": [],
+      "speed": 5.0,
+      "respawnTime": 5.0,
+      "appearLaps": [
+        4
+      ],
+      "groupId": 0,
+      "orderIndex": 0,
+      "triggerAppearIDs": [],
+      "triggerDisappearIDs": [],
+      "sourceAppearLaps": [
+        3
+      ],
+      "lapNumber": 4
+    }
+  ]
+}
